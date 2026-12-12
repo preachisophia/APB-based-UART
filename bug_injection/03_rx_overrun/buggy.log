@@ -1,0 +1,150 @@
+Command: /home/sophia/bug_inj/03_rx_overrun/VERIFY/bin/./simv +UVM_TESTNAME=uart_overrun_test +ntb_random_seed=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_MEDIUM +ENABLE_DUMP +fsdbfile=/home/sophia/bug_inj/03_rx_overrun/buggy/waves/uart_overrun_test.fsdb -cm line+cond+fsm+tgl+branch+assert -cm_dir ./uart_cov.vdb -cm_name uart_overrun_test_1 -l ./logs/uart_overrun_test.log
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version R-2020.12-SP2_Full64; Runtime version R-2020.12-SP2_Full64;  Dec 12 12:11 2026
+UVM_INFO @ 0: reporter [RNTST] Running test uart_overrun_test...
+*Verdi* Loading libsscore_vcs202012.so
+FSDB Dumper for VCS, Release Verdi_R-2020.12-SP2, Linux x86_64/64bit, 05/23/2021
+(C) 1996 - 2021 by Synopsys, Inc.
+*Verdi* : Create FSDB file '/home/sophia/bug_inj/03_rx_overrun/buggy/waves/uart_overrun_test.fsdb'
+*Verdi* : Begin traversing the scope (top), layer (0).
+*Verdi* : End of traversing.
+UVM_INFO /tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_root.svh(589) @ 0: reporter [UVMTOP] UVM testbench topology:
+--------------------------------------------------------------
+Name                       Type                    Size  Value
+--------------------------------------------------------------
+uvm_test_top               uart_overrun_test       -     @347 
+  e_h                      env                     -     @369 
+    apb_agth               apb_agent               -     @388 
+      drvh                 apb_driver              -     @740 
+        rsp_port           uvm_analysis_port       -     @759 
+        seq_item_port      uvm_seq_item_pull_port  -     @749 
+      monh                 apb_monitor             -     @584 
+        monitor_port       uvm_analysis_port       -     @593 
+      seqrh                apb_seqr                -     @603 
+        rsp_export         uvm_analysis_export     -     @612 
+        seq_item_export    uvm_seq_item_pull_imp   -     @730 
+        arbitration_queue  array                   0     -    
+        lock_queue         array                   0     -    
+        num_last_reqs      integral                32    'd1  
+        num_last_rsps      integral                32    'd1  
+    sb_h                   sb                      -     @406 
+      apb_imp              uvm_analysis_imp_apb    -     @415 
+      rx_imp               uvm_analysis_imp_urx    -     @435 
+      tx_imp               uvm_analysis_imp_utx    -     @425 
+    uart_agth              uart_agent              -     @397 
+      drvh                 uart_driver             -     @954 
+        rsp_port           uvm_analysis_port       -     @973 
+        seq_item_port      uvm_seq_item_pull_port  -     @963 
+      rx_monh              uart_monitor            -     @798 
+        monitor_port       uvm_analysis_port       -     @807 
+      seqrh                uart_seqr               -     @817 
+        rsp_export         uvm_analysis_export     -     @826 
+        seq_item_export    uvm_seq_item_pull_imp   -     @944 
+        arbitration_queue  array                   0     -    
+        lock_queue         array                   0     -    
+        num_last_reqs      integral                32    'd1  
+        num_last_rsps      integral                32    'd1  
+      tx_monh              uart_monitor            -     @779 
+        monitor_port       uvm_analysis_port       -     @788 
+    vseqrh                 vseqr                   -     @445 
+      rsp_export           uvm_analysis_export     -     @454 
+      seq_item_export      uvm_seq_item_pull_imp   -     @572 
+      arbitration_queue    array                   0     -    
+      lock_queue           array                   0     -    
+      num_last_reqs        integral                32    'd1  
+      num_last_rsps        integral                32    'd1  
+--------------------------------------------------------------
+
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 435000: uvm_test_top.e_h.vseqrh@@vseq [overrun_vseq] DUT: divisor 4, format 8N  1, FCR c6, IER 0
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 6575000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=62            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 12975000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=30            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 19375000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=7f            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 25775000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=22            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 32175000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=5d            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 38575000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=c1            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 44975000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=db            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 51375000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=62            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 57775000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=07            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 64175000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=3e            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 70575000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=20            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 76975000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=a8            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 83375000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=f0            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 89775000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=be            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 96175000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=3a            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 102575000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=58            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 109005000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=e7            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvm_tb/sb/sb.sv(112) @ 109005000: uvm_test_top.e_h.sb_h [SB] RX FIFO full, e7 is lost (overrun)
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 115405000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=b0            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvm_tb/sb/sb.sv(112) @ 115405000: uvm_test_top.e_h.sb_h [SB] RX FIFO full, b0 is lost (overrun)
+UVM_ERROR /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvm_tb/sb/sb.sv(101) @ 115695000: uvm_test_top.e_h.sb_h [SB] LSR mismatch: read 61 expected 03 (mask 9f)
+UVM_ERROR /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvm_tb/seq/vseq_base.sv(57) @ 115695000: uvm_test_top.e_h.vseqrh@@vseq [overrun_vseq] LSR overrun @14: read 61, expected 03 (mask 9f)
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 122555000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=70            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 128955000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=3f            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 135355000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=a5            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 141755000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=a0            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 148185000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=c7            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 154585000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=af            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 160985000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=89            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 167385000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=95            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 173785000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=90            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 180185000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=2c            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 186585000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=46            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 192985000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=44            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 199385000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=0e            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 205785000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=1b            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 212185000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=44            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 218585000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=d2            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 224985000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=ff            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 231385000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=62            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 237785000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=ca            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 244185000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=b9            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 250615000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=6a            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 257045000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=66            
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvm_tb/sb/sb.sv(112) @ 257045000: uvm_test_top.e_h.sb_h [SB] RX FIFO full, 66 is lost (overrun)
+UVM_ERROR /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvm_tb/sb/sb.sv(101) @ 257335000: uvm_test_top.e_h.sb_h [SB] LSR mismatch: read 61 expected 03 (mask 9f)
+UVM_ERROR /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvm_tb/seq/vseq_base.sv(57) @ 257335000: uvm_test_top.e_h.vseqrh@@vseq [overrun_vseq] overrun again @14: read 61, expected 03 (mask 9f)
+UVM_INFO /tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 258175000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO /home/sophia/bug_inj/03_rx_overrun/VERIFY/uvm_tb/sb/sb.sv(243) @ 258175000: uvm_test_top.e_h.sb_h [SB] checked: 0 TX characters, 40 RX characters (3 lost to overrun), 37 RBR reads, 0 register reads, 7 LSR reads, 0 IIR reads
+
+*** TEST FAILED: uart_overrun_test (4 errors) ***
+
+UVM_INFO /tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_report_server.svh(901) @ 258175000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   48
+UVM_WARNING :    0
+UVM_ERROR :    4
+UVM_FATAL :    0
+** Report counts by id
+[RNTST]     1
+[SB]     6
+[TEST_DONE]     1
+[UVMTOP]     1
+[overrun_vseq]     3
+[uvm_test_top.e_h.uart_agth.rx_monh]    40
+
+$finish called from file "/tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time            258175000
+"/home/sophia/bug_inj/03_rx_overrun/VERIFY/bench/top.sv", 75: top.C_TX_FIFO_FULL, 25817 attempts, 0 match
+"/home/sophia/bug_inj/03_rx_overrun/VERIFY/bench/top.sv", 76: top.C_RX_FIFO_FULL, 25817 attempts, 2032 match
+"/home/sophia/bug_inj/03_rx_overrun/VERIFY/bench/top.sv", 77: top.C_LOOPBACK, 25817 attempts, 0 match
+"/home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_if.sv", 40: top.uart_if0.C_TX_START, 25817 attempts, 0 match
+"/home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_if.sv", 41: top.uart_if0.C_RX_START, 25817 attempts, 105 match
+"/home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_if.sv", 42: top.uart_if0.C_IRQ, 25817 attempts, 0 match
+"/home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_if.sv", 43: top.uart_if0.C_IRQ_CLR, 25817 attempts, 0 match
+"/home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_if.sv", 44: top.uart_if0.C_TX_BREAK, 25817 attempts, 0 match
+"/home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_if.sv", 45: top.uart_if0.C_RX_BREAK, 25817 attempts, 0 match
+"/home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/uart_agent/uart_if.sv", 46: top.uart_if0.C_DUPLEX, 25817 attempts, 0 match
+"/home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/apb_agent/apb_if.sv", 79: top.apb_if0.C_WRITE, 25817 attempts, 5 match
+"/home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/apb_agent/apb_if.sv", 80: top.apb_if0.C_READ, 25817 attempts, 44 match
+"/home/sophia/bug_inj/03_rx_overrun/VERIFY/uvc/agent_top/apb_agent/apb_if.sv", 81: top.apb_if0.C_WAIT, 25817 attempts, 49 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 258175000 ps
+CPU Time:      1.120 seconds;       Data structure size:   0.7Mb
+Sat Dec 12 12:11:21 2026

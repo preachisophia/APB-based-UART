@@ -1,0 +1,209 @@
+Command: /home/sophia/bug_inj/01_tx_parity/VERIFY/bin/./simv +UVM_TESTNAME=uart_tx_test +ntb_random_seed=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_MEDIUM +ENABLE_DUMP +fsdbfile=/home/sophia/bug_inj/01_tx_parity/buggy/waves/uart_tx_test.fsdb -cm line+cond+fsm+tgl+branch+assert -cm_dir ./uart_cov.vdb -cm_name uart_tx_test_1 -l ./logs/uart_tx_test.log
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version R-2020.12-SP2_Full64; Runtime version R-2020.12-SP2_Full64;  Dec 12 12:10 2026
+UVM_INFO @ 0: reporter [RNTST] Running test uart_tx_test...
+*Verdi* Loading libsscore_vcs202012.so
+FSDB Dumper for VCS, Release Verdi_R-2020.12-SP2, Linux x86_64/64bit, 05/23/2021
+(C) 1996 - 2021 by Synopsys, Inc.
+*Verdi* : Create FSDB file '/home/sophia/bug_inj/01_tx_parity/buggy/waves/uart_tx_test.fsdb'
+*Verdi* : Begin traversing the scope (top), layer (0).
+*Verdi* : End of traversing.
+UVM_INFO /tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_root.svh(589) @ 0: reporter [UVMTOP] UVM testbench topology:
+--------------------------------------------------------------
+Name                       Type                    Size  Value
+--------------------------------------------------------------
+uvm_test_top               uart_tx_test            -     @347 
+  e_h                      env                     -     @369 
+    apb_agth               apb_agent               -     @388 
+      drvh                 apb_driver              -     @740 
+        rsp_port           uvm_analysis_port       -     @759 
+        seq_item_port      uvm_seq_item_pull_port  -     @749 
+      monh                 apb_monitor             -     @584 
+        monitor_port       uvm_analysis_port       -     @593 
+      seqrh                apb_seqr                -     @603 
+        rsp_export         uvm_analysis_export     -     @612 
+        seq_item_export    uvm_seq_item_pull_imp   -     @730 
+        arbitration_queue  array                   0     -    
+        lock_queue         array                   0     -    
+        num_last_reqs      integral                32    'd1  
+        num_last_rsps      integral                32    'd1  
+    sb_h                   sb                      -     @406 
+      apb_imp              uvm_analysis_imp_apb    -     @415 
+      rx_imp               uvm_analysis_imp_urx    -     @435 
+      tx_imp               uvm_analysis_imp_utx    -     @425 
+    uart_agth              uart_agent              -     @397 
+      drvh                 uart_driver             -     @954 
+        rsp_port           uvm_analysis_port       -     @973 
+        seq_item_port      uvm_seq_item_pull_port  -     @963 
+      rx_monh              uart_monitor            -     @798 
+        monitor_port       uvm_analysis_port       -     @807 
+      seqrh                uart_seqr               -     @817 
+        rsp_export         uvm_analysis_export     -     @826 
+        seq_item_export    uvm_seq_item_pull_imp   -     @944 
+        arbitration_queue  array                   0     -    
+        lock_queue         array                   0     -    
+        num_last_reqs      integral                32    'd1  
+        num_last_rsps      integral                32    'd1  
+      tx_monh              uart_monitor            -     @779 
+        monitor_port       uvm_analysis_port       -     @788 
+    vseqrh                 vseqr                   -     @445 
+      rsp_export           uvm_analysis_export     -     @454 
+      seq_item_export      uvm_seq_item_pull_imp   -     @572 
+      arbitration_queue    array                   0     -    
+      lock_queue           array                   0     -    
+      num_last_reqs        integral                32    'd1  
+      num_last_rsps        integral                32    'd1  
+--------------------------------------------------------------
+
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 435000: uvm_test_top.e_h.vseqrh@@vseq [tx_vseq] DUT: divisor 4, format 8N  1, FCR c6, IER 0
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 6605000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=c7            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 13045000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=04            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 19485000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=fe            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 25925000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=22            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 32365000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=8a            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 38805000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=1e            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 45245000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=21            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 51685000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=1e            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 58125000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=2f            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 64565000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=dd            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 71005000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=32            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 77445000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=1d            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 83885000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=c8            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 90325000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=02            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 96765000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=b6            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 103205000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=f4            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 109645000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=95            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 116085000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=27            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 122525000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=58            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 128965000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=96            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 135405000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=c2            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 141845000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=06            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 148285000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=5a            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 154725000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=46            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 161165000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=e6            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 167605000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=02            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 174045000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=f1            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 180485000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=1f            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 186925000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=c1            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 193365000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=28            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 199805000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=fa            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 206245000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=bc            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 212685000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=99            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 219125000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=e4            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 225565000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=96            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 232005000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=c4            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 238445000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=b0            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 244885000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=e1            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 251325000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=b7            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 257765000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=00            
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 258855000: uvm_test_top.e_h.vseqrh@@vseq [tx_vseq] DUT: divisor 8, format 7E  2, FCR c6, IER 0
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 272425000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=03 PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 272425000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 03
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 286585000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=2d PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 286585000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 2d
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 300745000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=65 PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 300745000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 65
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 314905000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=42 PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 314905000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 42
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 329065000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=24 PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 329065000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 24
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 343225000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=2f PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 343225000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 2f
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 357385000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=75 PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 357385000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 75
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 371545000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=4e PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 371545000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 4e
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 385705000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=68 PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 385705000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 68
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 399865000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=71 PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 399865000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 71
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 414025000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=1c PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 414025000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 1c
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 428185000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=40 PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 428185000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 40
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 442345000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=46 PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 442345000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 46
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 456505000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=55 PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 456505000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 55
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 470665000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=70 PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 470665000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 70
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 484825000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=45 PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 484825000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 45
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 486395000: uvm_test_top.e_h.vseqrh@@vseq [tx_vseq] DUT: divisor 2, format 6O  2, FCR c6, IER 0
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 489505000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=1f PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 489505000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 1f
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 492725000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=3c PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 492725000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 3c
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 495945000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=22 PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 495945000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 22
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 499165000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=0d PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 499165000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 0d
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 502385000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=2c PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 502385000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 2c
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 505605000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=37 PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 505605000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 37
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 508825000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=39 PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 508825000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 39
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 512045000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=1b PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 512045000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 1b
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 515265000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=2c PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 515265000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 2c
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 518485000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=1f PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 518485000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 1f
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 521705000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=03 PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 521705000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 03
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 524925000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=02 PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 524925000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 02
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 528145000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=19 PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 528145000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 19
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 531365000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=0f PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 531365000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 0f
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 534585000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=0d PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 534585000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 0d
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 537805000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=16 PE         
+UVM_ERROR /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(213) @ 537805000: uvm_test_top.e_h.sb_h [SB] wrong parity bit on TXD for 16
+UVM_INFO /tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 538355000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO /home/sophia/bug_inj/01_tx_parity/VERIFY/uvm_tb/sb/sb.sv(243) @ 538355000: uvm_test_top.e_h.sb_h [SB] checked: 72 TX characters, 0 RX characters (0 lost to overrun), 0 RBR reads, 0 register reads, 4 LSR reads, 0 IIR reads
+
+*** TEST FAILED: uart_tx_test (32 errors) ***
+
+UVM_INFO /tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_report_server.svh(901) @ 538355000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   79
+UVM_WARNING :    0
+UVM_ERROR :   32
+UVM_FATAL :    0
+** Report counts by id
+[RNTST]     1
+[SB]    33
+[TEST_DONE]     1
+[UVMTOP]     1
+[tx_vseq]     3
+[uvm_test_top.e_h.uart_agth.tx_monh]    72
+
+$finish called from file "/tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time            538355000
+"/home/sophia/bug_inj/01_tx_parity/VERIFY/bench/top.sv", 75: top.C_TX_FIFO_FULL, 53835 attempts, 744 match
+"/home/sophia/bug_inj/01_tx_parity/VERIFY/bench/top.sv", 76: top.C_RX_FIFO_FULL, 53835 attempts, 0 match
+"/home/sophia/bug_inj/01_tx_parity/VERIFY/bench/top.sv", 77: top.C_LOOPBACK, 53835 attempts, 0 match
+"/home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_if.sv", 40: top.uart_if0.C_TX_START, 53835 attempts, 182 match
+"/home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_if.sv", 41: top.uart_if0.C_RX_START, 53835 attempts, 0 match
+"/home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_if.sv", 42: top.uart_if0.C_IRQ, 53835 attempts, 0 match
+"/home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_if.sv", 43: top.uart_if0.C_IRQ_CLR, 53835 attempts, 0 match
+"/home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_if.sv", 44: top.uart_if0.C_TX_BREAK, 53835 attempts, 0 match
+"/home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_if.sv", 45: top.uart_if0.C_RX_BREAK, 53835 attempts, 0 match
+"/home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/uart_agent/uart_if.sv", 46: top.uart_if0.C_DUPLEX, 53835 attempts, 0 match
+"/home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/apb_agent/apb_if.sv", 79: top.apb_if0.C_WRITE, 53835 attempts, 87 match
+"/home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/apb_agent/apb_if.sv", 80: top.apb_if0.C_READ, 53835 attempts, 4 match
+"/home/sophia/bug_inj/01_tx_parity/VERIFY/uvc/agent_top/apb_agent/apb_if.sv", 81: top.apb_if0.C_WAIT, 53835 attempts, 91 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 538355000 ps
+CPU Time:      1.390 seconds;       Data structure size:   0.7Mb
+Sat Dec 12 12:10:37 2026

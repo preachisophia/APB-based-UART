@@ -1,0 +1,24 @@
+SEED=1  2026-12-12 11:22
+
+uart_reset_test              PASS   UVM_ERROR :    0   UVM_FATAL :    0
+uart_reg_rw_test             PASS   UVM_ERROR :    0   UVM_FATAL :    0
+uart_reg_access_test         PASS   UVM_ERROR :    0   UVM_FATAL :    0
+uart_tx_test                 PASS   UVM_ERROR :    0   UVM_FATAL :    0
+uart_rx_test                 PASS   UVM_ERROR :    0   UVM_FATAL :    0
+uart_full_duplex_test        PASS   UVM_ERROR :    0   UVM_FATAL :    0
+uart_all_formats_test        PASS   UVM_ERROR :    0   UVM_FATAL :    0
+uart_baud_rate_test          PASS   UVM_ERROR :    0   UVM_FATAL :    0
+uart_baud_tolerance_test     PASS   UVM_ERROR :    0   UVM_FATAL :    0
+uart_parity_error_test       PASS   UVM_ERROR :    0   UVM_FATAL :    0
+uart_framing_error_test      PASS   UVM_ERROR :    0   UVM_FATAL :    0
+uart_break_test              PASS   UVM_ERROR :    0   UVM_FATAL :    0
+uart_overrun_test            PASS   UVM_ERROR :    0   UVM_FATAL :    0
+uart_fifo_test               PASS   UVM_ERROR :    0   UVM_FATAL :    0
+uart_rx_trigger_irq_test     PASS   UVM_ERROR :    0   UVM_FATAL :    0
+uart_rx_timeout_irq_test     PASS   UVM_ERROR :    0   UVM_FATAL :    0
+uart_thre_irq_test           PASS   UVM_ERROR :    0   UVM_FATAL :    0
+uart_line_status_irq_test    PASS   UVM_ERROR :    0   UVM_FATAL :    0
+uart_irq_priority_test       PASS   UVM_ERROR :    0   UVM_FATAL :    0
+uart_loopback_test           PASS   UVM_ERROR :    0   UVM_FATAL :    0
+uart_rx_glitch_test          PASS   UVM_ERROR :    0   UVM_FATAL :    0
+uart_random_test             PASS   UVM_ERROR :    0   UVM_FATAL :    0

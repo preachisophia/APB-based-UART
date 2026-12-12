@@ -1,0 +1,11 @@
+--- a/RTL/uart_reg.v
++++ b/RTL/uart_reg.v
+@@ -196,7 +196,7 @@
+       irq <= 1'b0;
+     end
+     else begin
+-      if (IER[2] && ls_int)
++      if (IER[2] && ls_int && !(IER[0] && rx_int))
+         IIR <= 4'h6;
+       else if (IER[0] && rx_int)
+         IIR <= 4'h4;

@@ -1,0 +1,11 @@
+--- a/RTL/uart_rx.v
++++ b/RTL/uart_rx.v
+@@ -138,7 +138,7 @@
+             rx_state      <= IDLE;
+             framing_error <= ~rxd;
+             parity_error  <= LCR[3] && (rx_parity != exp_parity);
+-            if (rx_fifo_full && !pop_rx_fifo)
++            if (1'b0)
+               rx_overrun   <= 1'b1;
+             else
+               push_rx_fifo <= 1'b1;

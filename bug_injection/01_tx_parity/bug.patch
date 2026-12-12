@@ -1,0 +1,11 @@
+--- a/RTL/uart_tx.v
++++ b/RTL/uart_tx.v
+@@ -45,7 +45,7 @@
+ 
+   // LCR[4] = 1 even parity, 0 odd parity, LCR[5] = 1 stick parity (inverse of LCR[4])
+   wire data_xor   = ^(tx_buffer & data_mask);
+-  wire parity_bit = LCR[5] ? ~LCR[4] : (LCR[4] ? data_xor : ~data_xor);
++  wire parity_bit = LCR[5] ? ~LCR[4] : (LCR[4] ? ~data_xor : data_xor);
+ 
+   // 1.5 stop bits for 5 bit characters, 2 otherwise
+   wire [3:0] stop2_len = (LCR[1:0] == 2'b00) ? 4'd7 : 4'hf;

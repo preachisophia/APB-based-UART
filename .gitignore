@@ -1,0 +1,30 @@
+# specification documents are not part of this repository
+*.pdf
+*.doc
+*.docx
+spec/
+docs/spec/
+
+# VCS / Verdi build and run products
+VERIFY/bin/simv
+VERIFY/bin/simv.daidir/
+VERIFY/bin/csrc/
+VERIFY/bin/logs/
+VERIFY/bin/*.vdb/
+VERIFY/bin/urg*/
+VERIFY/bin/uart_urg_report*/
+VERIFY/bin/verdiLog/
+VERIFY/bin/novas*
+VERIFY/bin/ucli.key
+VERIFY/bin/vc_hdrs.h
+VERIFY/bin/tr_db.log
+VERIFY/bin/cm.log
+VERIFY/bin/*.fsdb
+VERIFY/bin/.fsm.sch.verilog.xml
+VERIFY/bin/verdi_config_file
+DVEfiles/
+
+# editor files
+*.swp
+*.swo
+*~

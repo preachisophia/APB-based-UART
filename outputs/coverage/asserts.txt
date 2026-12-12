@@ -1,0 +1,82 @@
+Assertions
+
+
+Assertions by Category
+           ASSERT PROPERTIES SEQUENCES
+Total          16         13         0
+Category 0     16         13         0
+
+-------------------------------------------------------------------------------
+
+Assertions by Severity
+           ASSERT PROPERTIES SEQUENCES
+Total          16         13         0
+Severity 0     16         13         0
+
+-------------------------------------------------------------------------------
+
+Summary for Assertions
+                 NUMBER PERCENT
+Total Number         16  100.00
+Uncovered             0    0.00
+Success              16  100.00
+Failure               0    0.00
+Incomplete            1    6.25
+Without Attempts      0    0.00
+
+-------------------------------------------------------------------------------
+
+Summary for Cover Properties
+             NUMBER PERCENT
+Total Number     13  100.00
+Uncovered         0    0.00
+Matches          13  100.00
+
+-------------------------------------------------------------------------------
+
+Detail Report for Assertions
+
+Assertions Success:
+        ASSERTIONS        CATEGORY SEVERITY ATTEMPTS REAL SUCCESSES FAILURES INCOMPLETE
+top.A_IIR_LEGAL                  0        0  1313518        1313430        0          0
+top.A_IRQ_MASKED                 0        0  1313518        1119397        0         20
+top.A_LOOPBACK_TXD               0        0  1313518          12706        0          0
+top.A_RX_FIFO_MAX                0        0  1313518        1313430        0          0
+top.A_TX_FIFO_MAX                0        0  1313518        1313430        0          0
+top.apb_if0.A_KNOWN              0        0  1313518        1313430        0          0
+top.apb_if0.A_RDATA              0        0  1313518           1531        0          0
+top.apb_if0.A_READY              0        0  1313518           3102        0          0
+top.apb_if0.A_RUPPER             0        0  1313518           1531        0          0
+top.apb_if0.A_SETUP              0        0  1313518           3102        0          0
+top.apb_if0.A_STABLE             0        0  1313518           3102        0          0
+top.apb_if0.A_WAIT               0        0  1313518           3102        0          0
+top.uart_if0.A_BAUD_RESET        0        0  1313518             22        0          0
+top.uart_if0.A_KNOWN             0        0  1313518        1313430        0          0
+top.uart_if0.A_TXD_LOW           0        0  1313518           1390        0          0
+top.uart_if0.A_TXD_RESET         0        0  1313518             22        0          0
+
+Assertions Incomplete:
+   ASSERTIONS    CATEGORY SEVERITY ATTEMPTS REAL SUCCESSES FAILURES INCOMPLETE
+top.A_IRQ_MASKED        0        0  1313518        1119397        0         20
+
+-------------------------------------------------------------------------------
+
+Detail Report for Cover Properties
+
+Cover Properties Matches:
+    COVER PROPERTIES    CATEGORY SEVERITY ATTEMPTS MATCHES INCOMPLETE
+top.C_LOOPBACK                 0        0  1313518    6698          0
+top.C_RX_FIFO_FULL             0        0  1313518    2822          0
+top.C_TX_FIFO_FULL             0        0  1313518    4131          0
+top.apb_if0.C_READ             0        0  1313518    1531          0
+top.apb_if0.C_WAIT             0        0  1313518    3102          0
+top.apb_if0.C_WRITE            0        0  1313518    1571          0
+top.uart_if0.C_DUPLEX          0        0  1313518   24479          0
+top.uart_if0.C_IRQ             0        0  1313518      56          0
+top.uart_if0.C_IRQ_CLR         0        0  1313518      56          0
+top.uart_if0.C_RX_BREAK        0        0  1313518      13          0
+top.uart_if0.C_RX_START        0        0  1313518    2422          0
+top.uart_if0.C_TX_BREAK        0        0  1313518      24          0
+top.uart_if0.C_TX_START        0        0  1313518    1390          0
+
+

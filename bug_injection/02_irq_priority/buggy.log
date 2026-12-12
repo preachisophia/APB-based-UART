@@ -1,0 +1,112 @@
+Command: /home/sophia/bug_inj/02_irq_priority/VERIFY/bin/./simv +UVM_TESTNAME=uart_irq_priority_test +ntb_random_seed=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_MEDIUM +ENABLE_DUMP +fsdbfile=/home/sophia/bug_inj/02_irq_priority/buggy/waves/uart_irq_priority_test.fsdb -cm line+cond+fsm+tgl+branch+assert -cm_dir ./uart_cov.vdb -cm_name uart_irq_priority_test_1 -l ./logs/uart_irq_priority_test.log
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version R-2020.12-SP2_Full64; Runtime version R-2020.12-SP2_Full64;  Dec 12 12:10 2026
+UVM_INFO @ 0: reporter [RNTST] Running test uart_irq_priority_test...
+*Verdi* Loading libsscore_vcs202012.so
+FSDB Dumper for VCS, Release Verdi_R-2020.12-SP2, Linux x86_64/64bit, 05/23/2021
+(C) 1996 - 2021 by Synopsys, Inc.
+*Verdi* : Create FSDB file '/home/sophia/bug_inj/02_irq_priority/buggy/waves/uart_irq_priority_test.fsdb'
+*Verdi* : Begin traversing the scope (top), layer (0).
+*Verdi* : End of traversing.
+UVM_INFO /tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_root.svh(589) @ 0: reporter [UVMTOP] UVM testbench topology:
+--------------------------------------------------------------
+Name                       Type                    Size  Value
+--------------------------------------------------------------
+uvm_test_top               uart_irq_priority_test  -     @347 
+  e_h                      env                     -     @369 
+    apb_agth               apb_agent               -     @388 
+      drvh                 apb_driver              -     @740 
+        rsp_port           uvm_analysis_port       -     @759 
+        seq_item_port      uvm_seq_item_pull_port  -     @749 
+      monh                 apb_monitor             -     @584 
+        monitor_port       uvm_analysis_port       -     @593 
+      seqrh                apb_seqr                -     @603 
+        rsp_export         uvm_analysis_export     -     @612 
+        seq_item_export    uvm_seq_item_pull_imp   -     @730 
+        arbitration_queue  array                   0     -    
+        lock_queue         array                   0     -    
+        num_last_reqs      integral                32    'd1  
+        num_last_rsps      integral                32    'd1  
+    sb_h                   sb                      -     @406 
+      apb_imp              uvm_analysis_imp_apb    -     @415 
+      rx_imp               uvm_analysis_imp_urx    -     @435 
+      tx_imp               uvm_analysis_imp_utx    -     @425 
+    uart_agth              uart_agent              -     @397 
+      drvh                 uart_driver             -     @954 
+        rsp_port           uvm_analysis_port       -     @973 
+        seq_item_port      uvm_seq_item_pull_port  -     @963 
+      rx_monh              uart_monitor            -     @798 
+        monitor_port       uvm_analysis_port       -     @807 
+      seqrh                uart_seqr               -     @817 
+        rsp_export         uvm_analysis_export     -     @826 
+        seq_item_export    uvm_seq_item_pull_imp   -     @944 
+        arbitration_queue  array                   0     -    
+        lock_queue         array                   0     -    
+        num_last_reqs      integral                32    'd1  
+        num_last_rsps      integral                32    'd1  
+      tx_monh              uart_monitor            -     @779 
+        monitor_port       uvm_analysis_port       -     @788 
+    vseqrh                 vseqr                   -     @445 
+      rsp_export           uvm_analysis_export     -     @454 
+      seq_item_export      uvm_seq_item_pull_imp   -     @572 
+      arbitration_queue    array                   0     -    
+      lock_queue           array                   0     -    
+      num_last_reqs        integral                32    'd1  
+      num_last_rsps        integral                32    'd1  
+--------------------------------------------------------------
+
+UVM_INFO /home/sophia/bug_inj/02_irq_priority/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 435000: uvm_test_top.e_h.vseqrh@@vseq [irq_priority_vseq] DUT: divisor 4, format 8E  1, FCR 06, IER 0
+UVM_INFO /home/sophia/bug_inj/02_irq_priority/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 7325000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=62 PE         
+UVM_ERROR /home/sophia/bug_inj/02_irq_priority/VERIFY/uvm_tb/sb/sb.sv(101) @ 7615000: uvm_test_top.e_h.sb_h [SB] IIR (line status pending) mismatch: read c4 expected c6 (mask ff)
+UVM_ERROR /home/sophia/bug_inj/02_irq_priority/VERIFY/uvm_tb/seq/vseq_base.sv(57) @ 7615000: uvm_test_top.e_h.vseqrh@@vseq [irq_priority_vseq] line status and data pending @08: read c4, expected c6 (mask ff)
+UVM_INFO /home/sophia/bug_inj/02_irq_priority/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 14605000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=65            
+UVM_INFO /home/sophia/bug_inj/02_irq_priority/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 14635000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=30            
+UVM_INFO /home/sophia/bug_inj/02_irq_priority/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 22535000: uvm_test_top.e_h.uart_agth.rx_monh [uvm_test_top.e_h.uart_agth.rx_monh] RXD data=7f            
+UVM_INFO /home/sophia/bug_inj/02_irq_priority/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 29605000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=a9            
+UVM_INFO /home/sophia/bug_inj/02_irq_priority/VERIFY/uvc/agent_top/uart_agent/uart_monitor.sv(104) @ 36685000: uvm_test_top.e_h.uart_agth.tx_monh [uvm_test_top.e_h.uart_agth.tx_monh] TXD data=02            
+UVM_INFO /tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 60445000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO /home/sophia/bug_inj/02_irq_priority/VERIFY/uvm_tb/sb/sb.sv(243) @ 60445000: uvm_test_top.e_h.sb_h [SB] checked: 3 TX characters, 3 RX characters (0 lost to overrun), 3 RBR reads, 0 register reads, 3 LSR reads, 12 IIR reads
+
+*** TEST FAILED: uart_irq_priority_test (2 errors) ***
+
+UVM_INFO /tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_report_server.svh(901) @ 60445000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   11
+UVM_WARNING :    0
+UVM_ERROR :    2
+UVM_FATAL :    0
+** Report counts by id
+[RNTST]     1
+[SB]     2
+[TEST_DONE]     1
+[UVMTOP]     1
+[irq_priority_vseq]     2
+[uvm_test_top.e_h.uart_agth.rx_monh]     3
+[uvm_test_top.e_h.uart_agth.tx_monh]     3
+
+$finish called from file "/tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time             60445000
+"/home/sophia/bug_inj/02_irq_priority/VERIFY/bench/top.sv", 75: top.C_TX_FIFO_FULL, 6044 attempts, 0 match
+"/home/sophia/bug_inj/02_irq_priority/VERIFY/bench/top.sv", 76: top.C_RX_FIFO_FULL, 6044 attempts, 0 match
+"/home/sophia/bug_inj/02_irq_priority/VERIFY/bench/top.sv", 77: top.C_LOOPBACK, 6044 attempts, 0 match
+"/home/sophia/bug_inj/02_irq_priority/VERIFY/uvc/agent_top/uart_agent/uart_if.sv", 40: top.uart_if0.C_TX_START, 6044 attempts, 11 match
+"/home/sophia/bug_inj/02_irq_priority/VERIFY/uvc/agent_top/uart_agent/uart_if.sv", 41: top.uart_if0.C_RX_START, 6044 attempts, 7 match
+"/home/sophia/bug_inj/02_irq_priority/VERIFY/uvc/agent_top/uart_agent/uart_if.sv", 42: top.uart_if0.C_IRQ, 6044 attempts, 5 match
+"/home/sophia/bug_inj/02_irq_priority/VERIFY/uvc/agent_top/uart_agent/uart_if.sv", 43: top.uart_if0.C_IRQ_CLR, 6044 attempts, 5 match
+"/home/sophia/bug_inj/02_irq_priority/VERIFY/uvc/agent_top/uart_agent/uart_if.sv", 44: top.uart_if0.C_TX_BREAK, 6044 attempts, 0 match
+"/home/sophia/bug_inj/02_irq_priority/VERIFY/uvc/agent_top/uart_agent/uart_if.sv", 45: top.uart_if0.C_RX_BREAK, 6044 attempts, 0 match
+"/home/sophia/bug_inj/02_irq_priority/VERIFY/uvc/agent_top/uart_agent/uart_if.sv", 46: top.uart_if0.C_DUPLEX, 6044 attempts, 316 match
+"/home/sophia/bug_inj/02_irq_priority/VERIFY/uvc/agent_top/apb_agent/apb_if.sv", 79: top.apb_if0.C_WRITE, 6044 attempts, 12 match
+"/home/sophia/bug_inj/02_irq_priority/VERIFY/uvc/agent_top/apb_agent/apb_if.sv", 80: top.apb_if0.C_READ, 6044 attempts, 18 match
+"/home/sophia/bug_inj/02_irq_priority/VERIFY/uvc/agent_top/apb_agent/apb_if.sv", 81: top.apb_if0.C_WAIT, 6044 attempts, 30 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 60445000 ps
+CPU Time:      0.640 seconds;       Data structure size:   0.7Mb
+Sat Dec 12 12:10:59 2026

@@ -1,0 +1,159 @@
+Command: /home/sophia/APB-UART-1uart/VERIFY/bin/./simv +UVM_TESTNAME=uart_all_formats_test +ntb_random_seed=1 +UVM_NO_RELNOTES +UVM_VERBOSITY=UVM_LOW -cm line+cond+fsm+tgl+branch+assert -cm_dir ./uart_cov.vdb -cm_name uart_all_formats_test_1 -l ./logs/uart_all_formats_test.log
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version R-2020.12-SP2_Full64; Runtime version R-2020.12-SP2_Full64;  Dec 12 11:22 2026
+UVM_INFO @ 0: reporter [RNTST] Running test uart_all_formats_test...
+UVM_INFO /tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_root.svh(589) @ 0: reporter [UVMTOP] UVM testbench topology:
+--------------------------------------------------------------
+Name                       Type                    Size  Value
+--------------------------------------------------------------
+uvm_test_top               uart_all_formats_test   -     @347 
+  e_h                      env                     -     @369 
+    apb_agth               apb_agent               -     @388 
+      drvh                 apb_driver              -     @740 
+        rsp_port           uvm_analysis_port       -     @759 
+        seq_item_port      uvm_seq_item_pull_port  -     @749 
+      monh                 apb_monitor             -     @584 
+        monitor_port       uvm_analysis_port       -     @593 
+      seqrh                apb_seqr                -     @603 
+        rsp_export         uvm_analysis_export     -     @612 
+        seq_item_export    uvm_seq_item_pull_imp   -     @730 
+        arbitration_queue  array                   0     -    
+        lock_queue         array                   0     -    
+        num_last_reqs      integral                32    'd1  
+        num_last_rsps      integral                32    'd1  
+    sb_h                   sb                      -     @406 
+      apb_imp              uvm_analysis_imp_apb    -     @415 
+      rx_imp               uvm_analysis_imp_urx    -     @435 
+      tx_imp               uvm_analysis_imp_utx    -     @425 
+    uart_agth              uart_agent              -     @397 
+      drvh                 uart_driver             -     @954 
+        rsp_port           uvm_analysis_port       -     @973 
+        seq_item_port      uvm_seq_item_pull_port  -     @963 
+      rx_monh              uart_monitor            -     @798 
+        monitor_port       uvm_analysis_port       -     @807 
+      seqrh                uart_seqr               -     @817 
+        rsp_export         uvm_analysis_export     -     @826 
+        seq_item_export    uvm_seq_item_pull_imp   -     @944 
+        arbitration_queue  array                   0     -    
+        lock_queue         array                   0     -    
+        num_last_reqs      integral                32    'd1  
+        num_last_rsps      integral                32    'd1  
+      tx_monh              uart_monitor            -     @779 
+        monitor_port       uvm_analysis_port       -     @788 
+    vseqrh                 vseqr                   -     @445 
+      rsp_export           uvm_analysis_export     -     @454 
+      seq_item_export      uvm_seq_item_pull_imp   -     @572 
+      arbitration_queue    array                   0     -    
+      lock_queue           array                   0     -    
+      num_last_reqs        integral                32    'd1  
+      num_last_rsps        integral                32    'd1  
+--------------------------------------------------------------
+
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 395000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 5N  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 14425000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 6N  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 30375000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 7N  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 48245000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 8N  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 68035000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 5N1.5, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 83105000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 6N  2, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 100975000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 7N  2, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 120765000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 8N  2, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 142475000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 5O  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 158425000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 6O  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 176295000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 7O  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 196085000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 8O  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 217795000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 5O1.5, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 234785000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 6O  2, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 254575000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 7O  2, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 276285000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 8O  2, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 299915000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 5N  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 313945000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 6N  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 329895000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 7N  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 347765000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 8N  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 367555000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 5N1.5, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 382625000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 6N  2, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 400495000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 7N  2, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 420285000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 8N  2, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 441995000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 5E  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 457945000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 6E  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 475815000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 7E  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 495605000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 8E  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 517315000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 5E1.5, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 534305000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 6E  2, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 554095000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 7E  2, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 575805000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 8E  2, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 599435000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 5N  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 613465000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 6N  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 629415000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 7N  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 647285000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 8N  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 667075000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 5N1.5, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 682145000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 6N  2, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 700015000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 7N  2, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 719805000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 8N  2, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 741515000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 5S1  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 757465000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 6S1  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 775335000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 7S1  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 795125000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 8S1  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 816835000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 5S11.5, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 833825000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 6S1  2, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 853615000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 7S1  2, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 875325000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 8S1  2, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 898955000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 5N  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 912985000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 6N  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 928935000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 7N  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 946805000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 8N  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 966595000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 5N1.5, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 981665000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 6N  2, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 999535000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 7N  2, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 1019325000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 8N  2, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 1041035000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 5S0  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 1056985000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 6S0  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 1074855000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 7S0  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 1094645000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 8S0  1, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 1116355000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 5S01.5, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 1133345000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 6S0  2, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 1153135000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 7S0  2, FCR c6, IER 0
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/seq/vseq_base.sv(74) @ 1174845000: uvm_test_top.e_h.vseqrh@@vseq [all_formats_vseq] DUT: divisor 2, format 8S0  2, FCR c6, IER 0
+UVM_INFO /tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 1198415000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO /home/sophia/APB-UART-1uart/VERIFY/uvm_tb/sb/sb.sv(243) @ 1198415000: uvm_test_top.e_h.sb_h [SB] checked: 192 TX characters, 192 RX characters (0 lost to overrun), 192 RBR reads, 0 register reads, 128 LSR reads, 0 IIR reads
+
+*** TEST PASSED: uart_all_formats_test ***
+
+UVM_INFO /tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_report_server.svh(901) @ 1198415000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   68
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[RNTST]     1
+[SB]     1
+[TEST_DONE]     1
+[UVMTOP]     1
+[all_formats_vseq]    64
+
+$finish called from file "/tools/synopsys/vcs/R-2020.12-SP2/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time           1198415000
+"/home/sophia/APB-UART-1uart/VERIFY/bench/top.sv", 75: top.C_TX_FIFO_FULL, 119841 attempts, 0 match
+"/home/sophia/APB-UART-1uart/VERIFY/bench/top.sv", 76: top.C_RX_FIFO_FULL, 119841 attempts, 0 match
+"/home/sophia/APB-UART-1uart/VERIFY/bench/top.sv", 77: top.C_LOOPBACK, 119841 attempts, 0 match
+"/home/sophia/APB-UART-1uart/VERIFY/uvc/agent_top/uart_agent/uart_if.sv", 40: top.uart_if0.C_TX_START, 119841 attempts, 472 match
+"/home/sophia/APB-UART-1uart/VERIFY/uvc/agent_top/uart_agent/uart_if.sv", 41: top.uart_if0.C_RX_START, 119841 attempts, 479 match
+"/home/sophia/APB-UART-1uart/VERIFY/uvc/agent_top/uart_agent/uart_if.sv", 42: top.uart_if0.C_IRQ, 119841 attempts, 0 match
+"/home/sophia/APB-UART-1uart/VERIFY/uvc/agent_top/uart_agent/uart_if.sv", 43: top.uart_if0.C_IRQ_CLR, 119841 attempts, 0 match
+"/home/sophia/APB-UART-1uart/VERIFY/uvc/agent_top/uart_agent/uart_if.sv", 44: top.uart_if0.C_TX_BREAK, 119841 attempts, 0 match
+"/home/sophia/APB-UART-1uart/VERIFY/uvc/agent_top/uart_agent/uart_if.sv", 45: top.uart_if0.C_RX_BREAK, 119841 attempts, 0 match
+"/home/sophia/APB-UART-1uart/VERIFY/uvc/agent_top/uart_agent/uart_if.sv", 46: top.uart_if0.C_DUPLEX, 119841 attempts, 0 match
+"/home/sophia/APB-UART-1uart/VERIFY/uvc/agent_top/apb_agent/apb_if.sv", 79: top.apb_if0.C_WRITE, 119841 attempts, 512 match
+"/home/sophia/APB-UART-1uart/VERIFY/uvc/agent_top/apb_agent/apb_if.sv", 80: top.apb_if0.C_READ, 119841 attempts, 320 match
+"/home/sophia/APB-UART-1uart/VERIFY/uvc/agent_top/apb_agent/apb_if.sv", 81: top.apb_if0.C_WAIT, 119841 attempts, 832 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 1198415000 ps
+CPU Time:      1.820 seconds;       Data structure size:   0.7Mb
+Sat Dec 12 11:22:05 2026

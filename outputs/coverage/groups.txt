@@ -1,0 +1,16 @@
+Testbench Group List
+
+Total Groups Coverage Summary 
+SCORE  WEIGHT 
+100.00 1      
+
+
+Total groups in report: 5
+-------------------------------------------------------------------------------
+SCORE  WEIGHT GOAL   AT LEAST PER INSTANCE AUTO BIN MAX PRINT MISSING COMMENT NAME                    
+100.00 1      100    1        0            64           64                    uart_pkg::sb::cg_fifo   
+100.00 1      100    1        0            64           64                    uart_pkg::sb::cg_frame  
+100.00 1      100    1        0            64           64                    uart_pkg::sb::cg_mode   
+100.00 1      100    1        0            64           64                    uart_pkg::sb::cg_iir    
+100.00 1      100    1        0            64           64                    uart_pkg::sb::cg_rx_err 
+
